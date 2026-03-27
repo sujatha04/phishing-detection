@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="result-container">
+    <h1>Detection Result</h1>
+
+    <div class="result-card" id="card">
+        <p id="output"></p>
+    </div>
+
+    <a href="analyze.html" class="btn">Analyze Again</a>
+</div>
+
+<script>
+let result = localStorage.getItem("result");
+let output = document.getElementById("output");
+let card = document.getElementById("card");
+
+if(result === "Phishing"){
+    output.innerHTML = "⚠️ Phishing Website Detected";
+    card.style.border = "2px solid red";
+}else{
+    output.innerHTML = "✅ Safe Website";
+    card.style.border = "2px solid green";
+}
+</script>
+
+</body>
+</html>

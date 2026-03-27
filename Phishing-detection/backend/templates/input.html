@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="bg-image">
+
+<div class="dashboard">
+    <h2>Analyze URL</h2>
+
+    <form action="/predict" method="POST">
+        <input type="text" name="url" placeholder="Enter URL">
+        <button type="submit">Analyze</button>
+    </form>
+</div>
+
+</body>
+</html>

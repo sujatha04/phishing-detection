@@ -1,0 +1,110 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI';
+    background: #020617;
+    color: white;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    background: rgba(0,0,0,0.7);
+}
+
+.navbar a {
+    color: #38bdf8;
+    text-decoration: none;
+}
+
+/* Hero */
+.hero {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 90vh;
+}
+
+.hero img {
+    width: 400px;
+    animation: float 3s infinite;
+}
+
+.hero-text h1 {
+    font-size: 45px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #38bdf8;
+    color: black;
+    border-radius: 8px;
+    margin-top: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+}
+
+/* Background Image Page */
+.bg-image {
+    background: url('images/phishing.png') no-repeat center/cover;
+}
+
+/* Dashboard */
+.dashboard {
+    text-align: center;
+    margin-top: 150px;
+}
+
+/* Glass Box */
+.glass-box {
+    backdrop-filter: blur(15px);
+    background: rgba(255,255,255,0.1);
+    padding: 40px;
+    width: 350px;
+    margin: auto;
+    border-radius: 10px;
+}
+
+/* Input */
+input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+}
+
+/* Button */
+button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+    background: #38bdf8;
+    border: none;
+    border-radius: 8px;
+}
+
+/* Result */
+.result-container {
+    text-align: center;
+    margin-top: 150px;
+}
+
+.result-card {
+    padding: 40px;
+    background: #0f172a;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+/* Animations */
+@keyframes float {
+    0% {transform: translateY(0);}
+    50% {transform: translateY(-15px);}
+    100% {transform: translateY(0);}
+}

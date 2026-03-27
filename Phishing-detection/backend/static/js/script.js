@@ -1,0 +1,16 @@
+const API_URL = "http://127.0.0.1:5000/predict";
+
+function checkURL() {
+    let url = document.getElementById("url").value;
+
+    fetch(API_URL, {
+        method: "POST",
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({url: url})
+    })
+    .then(res => res.json())
+    .then(data => {
+        localStorage.setItem("result", data.result);
+        window.location.href = "result.html";
+    });
+}
